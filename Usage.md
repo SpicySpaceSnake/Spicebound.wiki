@@ -23,4 +23,4 @@ _This only works if you own Starbound through Steam!_
 4. Ensure that the "Local path" field is set to Starbound's mods folder + the mod's ID (eg. `.../Starbound/mods/Spicebound`), then click Clone.
 5. GitHub Desktop has now created a clone of the mod's repository locally!
    * Does not automatically update, but clicking the "Fetch origin" button near the top of the window fetches the current version of your selected branch.
-   * Will also not default to the latest stable release; to do this, you need to go to the History tab in the app, right-click the commit that shows your desired version number on the right, and click "Checkout commit".
+   * Will also not default to the latest stable release. To ensure that you fetch a stable release, you need to go to the History tab in the app, right-click the commit that shows your desired version number on the right, and click "Checkout commit".
