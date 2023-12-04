@@ -1,0 +1,25 @@
+Getting and using Spicebound isn't difficult, but I figured I should have this here anyway.
+
+# Installation
+
+## Subscribing with Steam
+_This only works if you own Starbound through Steam!_
+1. Visit the desired mod's page on Starbound's Steam Workshop.
+2. Click "Subscribe" and wait for the Steam Desktop Client to download the mod (you can also open Starbound to force a download).
+3. Steam will automatically place the mod in a special folder alongside other mods from the Steam Workshop, and the mod should appear in Starbound's "Mods" menu. Now, you're good to go!
+   * Steam will update the mod automatically.
+
+## Downloading with ModWorkshop or GitHub
+1. Visit the desired mod's page on ModWorkshop or its GitHub repo's Releases tab.
+2. Click "Download" (ModWorkshop) or click on the .pak file named `Spicebound` (GitHub).
+   * GitHub releases are the only way to access previous updates.
+3. Drag the mod into Starbound's mods folder. Now, you're good to go!
+   * Will not auto-update!
+
+## Synchronizing Locally with GitHub Desktop
+1. Download [GitHub Desktop](https://desktop.github.com) and go through the sign-in process.
+2. Visit the desired mod's GitHub repo.
+3. Click the green "Code" button in the Code tab, then click "Open with GitHub Desktop" in the context menu. GitHub will ask to open a link in GitHub Desktop.
+4. Ensure that the "Local path" field is set to Starbound's mods folder + the mod's ID (eg. `.../Starbound/mods/Spicebound`), then click Clone.
+5. GitHub Desktop has now created a clone of the mod's repository locally!
+   * Does not automatically update, but clicking the "Fetch origin" button near the top of the window fetches the current version of your selected branch.
